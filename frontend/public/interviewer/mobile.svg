@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdf4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5d0fe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcd34d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 背景 -->
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <!-- 身体 -->
+  <ellipse cx="100" cy="220" rx="70" ry="50" fill="#db2777"/>
+  <!-- 脖子 -->
+  <rect x="85" y="130" width="30" height="20" fill="#fcd34d"/>
+  <!-- 脸 -->
+  <circle cx="100" cy="100" r="50" fill="url(#face)"/>
+  <!-- 头发 -->
+  <path d="M50 85 Q50 40 100 40 Q150 40 150 85 Q140 60 100 60 Q60 60 50 85" fill="#1e293b"/>
+  <!-- 眼睛 -->
+  <ellipse cx="80" cy="95" rx="8" ry="10" fill="white"/>
+  <ellipse cx="120" cy="95" rx="8" ry="10" fill="white"/>
+  <circle cx="82" cy="97" r="5" fill="#1e293b"/>
+  <circle cx="122" cy="97" r="5" fill="#1e293b"/>
+  <!-- 嘴巴 -->
+  <path d="M80 120 Q100 132 120 120" stroke="#1e293b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 手机符号 -->
+  <rect x="155" y="25" width="20" height="35" rx="3" fill="#1e293b" opacity="0.8"/>
+  <rect x="158" y="30" width="14" height="22" fill="white" opacity="0.5"/>
+  <!-- 耳朵 -->
+  <ellipse cx="50" cy="100" rx="8" ry="12" fill="#fcd34d"/>
+  <ellipse cx="150" cy="100" rx="8" ry="12" fill="#fcd34d"/>
+</svg>

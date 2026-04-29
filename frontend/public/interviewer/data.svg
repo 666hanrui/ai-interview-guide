@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#eff6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bfdbfe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcd34d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 背景 -->
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <!-- 身体 -->
+  <ellipse cx="100" cy="220" rx="70" ry="50" fill="#2563eb"/>
+  <!-- 脖子 -->
+  <rect x="85" y="130" width="30" height="20" fill="#fcd34d"/>
+  <!-- 脸 -->
+  <circle cx="100" cy="100" r="50" fill="url(#face)"/>
+  <!-- 头发 -->
+  <path d="M50 85 Q50 40 100 40 Q150 40 150 85 Q140 60 100 60 Q60 60 50 85" fill="#1e293b"/>
+  <!-- 眼睛 -->
+  <ellipse cx="80" cy="95" rx="8" ry="10" fill="white"/>
+  <ellipse cx="120" cy="95" rx="8" ry="10" fill="white"/>
+  <circle cx="82" cy="97" r="5" fill="#1e293b"/>
+  <circle cx="122" cy="97" r="5" fill="#1e293b"/>
+  <!-- 嘴巴 -->
+  <path d="M85 120 Q100 130 115 120" stroke="#1e293b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 数据图表符号 -->
+  <rect x="150" y="30" width="8" height="20" fill="#2563eb" opacity="0.8"/>
+  <rect x="160" y="40" width="8" height="10" fill="#2563eb" opacity="0.8"/>
+  <rect x="170" y="35" width="8" height="15" fill="#2563eb" opacity="0.8"/>
+  <!-- 耳朵 -->
+  <ellipse cx="50" cy="100" rx="8" ry="12" fill="#fcd34d"/>
+  <ellipse cx="150" cy="100" rx="8" ry="12" fill="#fcd34d"/>
+</svg>

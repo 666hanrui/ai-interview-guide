@@ -1,0 +1,45 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+.gradle/
+build/
+
+# Ignore Gradle build output directory
+/app/bin
+/app/build
+
+# Node modules
+frontend/node_modules/
+*.lock
+pnpm-lock.yaml
+package-lock.json
+
+# IDE
+/.claude
+/.idea
+*.iml
+.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Application-dev config (contains secrets)
+/app/src/main/resources/application-dev.yml
+
+# Docs
+/docs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
